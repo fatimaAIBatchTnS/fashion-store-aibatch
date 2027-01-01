@@ -1,0 +1,6 @@
+{
+  "name": "Fashion&Fashion — Pakistani Women's Clothing",
+  "description": "Contemporary and traditional Pakistani women's fashion established in Karachi in 2016. Shop luxury pret, lawn, festive formalwear, and ready-to-wear suits across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
